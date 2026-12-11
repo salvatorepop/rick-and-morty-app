@@ -1,0 +1,32 @@
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.badge strong {
+  font-weight: 600;
+}
+
+.status {
+  background: var(--badge-status);
+}
+
+.gender {
+  background: var(--badge-gender);
+}
+
+.species {
+  background: var(--badge-species);
+}
+
+.origin {
+  background: var(--badge-origin);
+}
+
+.location {
+  background: var(--badge-location);
+}

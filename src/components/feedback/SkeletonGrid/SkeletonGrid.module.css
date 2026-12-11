@@ -1,0 +1,33 @@
+.card {
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--color-card);
+  box-shadow: var(--shadow-card);
+}
+
+.image,
+.text {
+  border-radius: var(--radius-sm);
+  background: linear-gradient(90deg, #ececec 25%, #f6f6f6 50%, #ececec 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s ease-in-out infinite;
+}
+
+.image {
+  aspect-ratio: 1;
+}
+
+.text {
+  width: 60%;
+  height: 12px;
+  margin: 12px 2px 6px;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}

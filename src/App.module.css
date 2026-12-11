@@ -1,0 +1,5 @@
+.app {
+  width: min(100% - 32px, 960px);
+  margin: 0 auto;
+  padding: var(--space-6) 0 var(--space-6);
+}
